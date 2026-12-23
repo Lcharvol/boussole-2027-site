@@ -7,7 +7,7 @@ describe("mesure d'audience : aucune donnée d'opinion", () => {
       '/boussole-2027-site/resultat/rapide/#2.20261021.r.abc.123',
       '/boussole-2027-site/resultat/?r=abcdef',
       '/boussole-2027-site/test/#reprendre=2.x.y&vers=complet',
-      '/boussole-2027-site/comparer/?c=marine-tondelier,edouard-philippe#x',
+      '/boussole-2027-site/comparer/?c=jean-luc-melenchon,edouard-philippe#x',
       'https://lcharvol.github.io/boussole-2027-site/?ref=tiktok-story-1#a?b',
     ];
     for (const u of cas) {
