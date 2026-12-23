@@ -85,11 +85,11 @@ verifier(!adresseApres.includes('ref='), `ref : le paramètre reste dans l'adres
 
 // 2. Comparateur : ?c=… n'est pas envoyé, mais reste dans l'adresse (le partage fonctionne toujours).
 let adresseComparateur = '';
-const r2 = await scenario('comparateur', `${B}comparer/?c=marine-tondelier,edouard-philippe`, async (page) => {
+const r2 = await scenario('comparateur', `${B}comparer/?c=jean-luc-melenchon,edouard-philippe`, async (page) => {
   adresseComparateur = await page.evaluate(() => location.search);
 });
 verifier(r2.length === 1 && r2[0].p === '/boussole-2027-site/comparer/', `comparateur : ${JSON.stringify(r2)}`);
-verifier(adresseComparateur.includes('c=marine-tondelier'), `comparateur : la sélection a disparu de l'adresse (${adresseComparateur})`);
+verifier(adresseComparateur.includes('c=jean-luc-melenchon'), `comparateur : la sélection a disparu de l'adresse (${adresseComparateur})`);
 
 // 3. Parcours complet du test (mode rapide) : test commencé, test terminé, puis page de résultat sans fragment.
 const r3 = await scenario('test', `${B}test/`, async (page) => {
